@@ -1,231 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Portafolio</title>
-    <link href="https://fonts.googleapis.com/css?family=Raleway:400,600,700,800" rel="stylesheet"> 
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
-    <link rel="stylesheet" href="/assets/css/style.css">
-
+<meta charset="utf-8">
+<title>Julio Adriazola, diseñador gráfico digital</title>
+<meta name="claude:search" content="Portafolio de diseño gráfico digital en una sola página, con secciones Yo soy, Mi trabajo, Referencias y Hablemos. Fondo gris oscuro, títulos blancos y rojos entre barras, galería con filtros y una ventana que amplía cada trabajo. Primera versión con espacios por completar.">
+<meta name="description" content="Portafolio de Julio Adriazola, diseñador gráfico digital.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-        <nav class="navbar navbar-expand-lg navbar-dark morado">
-            <div class="container">
-                <a class="navbar-brand" href="#">J</a>
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="navbar-toggler-icon"></span>
-                </button>
-                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                            <ul class="navbar-nav">
-                                <li class="nav-item active">
-                                <a class="nav-link" href="#">Inicio <span class="sr-only">(current)</span></a>
-                                </li>
-                                <li class="nav-item">
-                                <a class="nav-link" href="#sobremi">Sobre mí</a>
-                                </li>
-                                <li class="nav-item">
-                                <a class="nav-link" href="#experiencia">Experiencia</a>
-                                </li>
-                                <li class="nav-item">
-                                        <a class="nav-link" href="#ultimostrabajos">Últimos trabajos</a>
-                                </li>
-                                <li class="nav-item">
-                                        <a class="nav-link" href="#contacto">Contactos</a>
-                                </li>
+<header id="inicio">
+  <div class="barra">
+    <a class="logo" href="#inicio" aria-label="Julio Adriazola, volver al inicio">J<span class="r">A</span></a>
+    <button class="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path class="l" d="M5 8h22M5 16h22M5 24h22"/><path class="x" d="M7 7l18 18M25 7L7 25"/></svg>
+    </button>
+    <nav id="menu" aria-label="Principal">
+      <a href="#yo-soy" aria-current="true">Yo soy</a>
+      <a href="#mi-trabajo">Mi trabajo</a>
+      <a href="#referencias">Referencias</a>
+      <a href="#hablemos">Hablemos</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="portada">
+    <h1>
+      <span class="oculto">Bienvenido, este es mi portafolio</span>
+      <svg class="lema" viewBox="290 200 790 190" aria-hidden="true"><g fill="#fff"><path transform="translate(-289.46 92.73)" d="M 738.42 143.98 C 740.13 146.35 740.99 149.2 740.99 152.51 C 740.99 155.92 740.12 158.66 738.4 160.73 C 737.44 161.89 736.02 162.95 734.14 163.91 C 736.99 164.95 739.14 166.59 740.59 168.84 C 742.04 171.09 742.77 173.82 742.77 177.03 C 742.77 180.34 741.94 183.31 740.28 185.93 C 739.23 187.68 737.91 189.14 736.32 190.33 C 734.54 191.7 732.44 192.63 730.01 193.14 C 727.59 193.64 724.96 193.89 722.12 193.89 L 696.95 193.89 L 696.95 138.03 L 723.94 138.03 C 730.76 138.13 735.58 140.11 738.42 143.98 Z M 708.09 147.73 L 708.09 160.05 L 721.67 160.05 C 724.09 160.05 726.06 159.59 727.57 158.66 C 729.09 157.74 729.84 156.11 729.84 153.76 C 729.84 151.15 728.84 149.44 726.84 148.6 C 725.12 148.02 722.92 147.73 720.24 147.73 L 708.09 147.73 Z M 708.09 169.3 L 708.09 184.19 L 721.65 184.19 C 724.07 184.19 725.96 183.86 727.31 183.21 C 729.76 181.99 730.98 179.67 730.98 176.23 C 730.98 173.33 729.79 171.33 727.42 170.24 C 726.1 169.64 724.24 169.32 721.84 169.3 L 708.09 169.3 Z"/><path transform="translate(-305.29 92.73)" d="M 779.3 193.89 L 767.7 193.89 L 767.7 138.03 L 779.3 138.03 L 779.3 193.89 Z"/><path transform="translate(-311.88 92.73)" d="M 838.11 147.92 L 808.55 147.92 L 808.55 159.78 L 835.69 159.78 L 835.69 169.49 L 808.55 169.49 L 808.55 183.85 L 839.48 183.85 L 839.48 193.89 L 797.14 193.89 L 797.14 138.03 L 838.11 138.03 L 838.11 147.92 Z"/><path transform="translate(-326.65 92.73)" d="M 863.16 138.03 L 875.39 138.03 L 897.57 176.98 L 897.57 138.03 L 908.45 138.03 L 908.45 193.89 L 896.78 193.89 L 874.03 154.25 L 874.03 193.89 L 863.16 193.89 L 863.16 138.03 Z"/><path transform="translate(-255.87 70.35)" d="M 583.71 238.03 L 595.84 238.03 L 576.79 293.89 L 565.77 293.89 L 546.87 238.03 L 559.34 238.03 L 571.47 280.44 L 583.71 238.03 Z"/><path transform="translate(-272.09 70.35)" d="M 660.33 247.92 L 630.77 247.92 L 630.77 259.78 L 657.9 259.78 L 657.9 269.49 L 630.77 269.49 L 630.77 283.85 L 661.69 283.85 L 661.69 293.89 L 619.36 293.89 L 619.36 238.03 L 660.33 238.03 L 660.33 247.92 Z"/><path transform="translate(-286.87 70.35)" d="M 685.37 238.03 L 697.61 238.03 L 719.79 276.98 L 719.79 238.03 L 730.67 238.03 L 730.67 293.89 L 718.99 293.89 L 696.25 254.25 L 696.25 293.89 L 685.37 293.89 L 685.37 238.03 Z"/><path transform="translate(-302.81 70.35)" d="M 768.21 293.89 L 756.61 293.89 L 756.61 238.03 L 768.21 238.03 L 768.21 293.89 Z"/><path transform="translate(-309.30 70.35)" d="M 818.35 239.24 C 822.27 240.53 825.45 242.89 827.87 246.33 C 829.82 249.11 831.15 252.11 831.86 255.35 C 832.56 258.58 832.92 261.67 832.92 264.6 C 832.92 272.02 831.43 278.32 828.44 283.47 C 824.4 290.42 818.15 293.89 809.7 293.89 L 785.62 293.89 L 785.62 238.03 L 809.7 238.03 C 813.17 238.08 816.05 238.48 818.35 239.24 Z M 796.95 247.73 L 796.95 284.19 L 807.73 284.19 C 813.25 284.19 817.09 281.48 819.27 276.04 C 820.46 273.06 821.06 269.51 821.06 265.39 C 821.06 259.71 820.16 255.34 818.38 252.3 C 816.59 249.25 813.05 247.73 807.73 247.73 L 796.95 247.73 Z"/><path transform="translate(-324.86 70.84)" d="M 900.25 288.44 C 896.03 292.78 889.93 294.96 881.94 294.96 C 873.96 294.96 867.86 292.78 863.64 288.44 C 857.98 283.11 855.15 275.43 855.15 265.39 C 855.15 255.16 857.98 247.48 863.64 242.35 C 867.86 238 873.96 235.83 881.94 235.83 C 889.93 235.83 896.03 238 900.25 242.35 C 905.89 247.48 908.7 255.16 908.7 265.39 C 908.7 275.43 905.89 283.11 900.25 288.44 Z M 892.96 279.95 C 895.67 276.54 897.03 271.68 897.03 265.39 C 897.03 259.13 895.67 254.28 892.96 250.86 C 890.24 247.43 886.57 245.72 881.94 245.72 C 877.32 245.72 873.63 247.43 870.88 250.84 C 868.12 254.25 866.75 259.1 866.75 265.39 C 866.75 271.68 868.12 276.54 870.88 279.95 C 873.63 283.36 877.32 285.06 881.94 285.06 C 886.57 285.06 890.24 283.36 892.96 279.95 Z"/><path transform="translate(-345.88 92.73)" d="M 949.1 193.89 L 949.1 138 L 986.28 138 L 986.28 142.5 L 954.38 142.5 L 954.38 162.68 L 983.18 162.68 L 983.18 167.19 L 954.38 167.19 L 954.38 189.39 L 987.06 189.39 L 987.06 193.89 L 949.1 193.89 Z"/><path transform="translate(-358.70 93.16)" d="M 1011.52 176.77 C 1011.73 179.26 1012.28 181.37 1013.19 183.1 C 1014.1 184.84 1015.26 186.24 1016.68 187.33 C 1018.11 188.42 1019.75 189.21 1021.61 189.7 C 1023.47 190.19 1025.47 190.44 1027.59 190.44 C 1030.07 190.44 1032.22 190.13 1034.03 189.5 C 1035.84 188.88 1037.32 188.04 1038.46 186.98 C 1039.59 185.92 1040.44 184.69 1040.98 183.29 C 1041.52 181.9 1041.79 180.42 1041.79 178.87 C 1041.79 176.7 1041.3 174.94 1040.32 173.59 C 1039.34 172.25 1038.06 171.15 1036.48 170.29 C 1034.9 169.44 1033.09 168.75 1031.04 168.24 C 1029 167.72 1026.9 167.21 1024.76 166.72 C 1022.61 166.23 1020.51 165.65 1018.47 164.98 C 1016.42 164.3 1014.61 163.4 1013.04 162.26 C 1011.46 161.12 1010.18 159.66 1009.19 157.87 C 1008.21 156.09 1007.72 153.83 1007.72 151.08 C 1007.72 149.17 1008.12 147.3 1008.92 145.49 C 1009.72 143.68 1010.91 142.08 1012.49 140.68 C 1014.07 139.28 1016.05 138.17 1018.43 137.34 C 1020.81 136.52 1023.55 136.1 1026.66 136.1 C 1029.81 136.1 1032.57 136.54 1034.92 137.42 C 1037.28 138.3 1039.23 139.5 1040.79 141.03 C 1042.34 142.56 1043.5 144.33 1044.28 146.35 C 1045.05 148.36 1045.44 150.51 1045.44 152.79 L 1040.4 152.79 C 1040.4 150.67 1040.02 148.83 1039.27 147.28 C 1038.52 145.73 1037.5 144.46 1036.21 143.47 C 1034.91 142.49 1033.44 141.77 1031.78 141.3 C 1030.12 140.83 1028.42 140.6 1026.66 140.6 C 1023.97 140.6 1021.7 140.98 1019.87 141.73 C 1018.03 142.48 1016.57 143.45 1015.48 144.64 C 1014.39 145.83 1013.64 147.15 1013.23 148.6 C 1012.81 150.05 1012.74 151.5 1013 152.94 C 1013.31 154.76 1014.03 156.2 1015.17 157.29 C 1016.31 158.38 1017.71 159.27 1019.36 159.97 C 1021.02 160.67 1022.84 161.24 1024.83 161.68 C 1026.83 162.12 1028.86 162.58 1030.93 163.07 C 1033 163.57 1035 164.15 1036.94 164.82 C 1038.88 165.49 1040.6 166.4 1042.1 167.54 C 1043.61 168.68 1044.81 170.14 1045.71 171.92 C 1046.62 173.71 1047.07 175.95 1047.07 178.64 C 1047.07 183.81 1045.29 187.82 1041.72 190.67 C 1038.15 193.51 1033.13 194.94 1026.66 194.94 C 1023.76 194.94 1021.07 194.56 1018.59 193.81 C 1016.1 193.06 1013.95 191.92 1012.14 190.4 C 1010.33 188.87 1008.92 186.98 1007.91 184.73 C 1006.9 182.48 1006.4 179.83 1006.4 176.77 L 1011.52 176.77 Z"/><path transform="translate(-371.77 92.73)" d="M 1064.8 138 L 1105.47 138 L 1105.47 142.5 L 1087.77 142.5 L 1087.77 193.89 L 1082.5 193.89 L 1082.5 142.5 L 1064.8 142.5 L 1064.8 138 Z"/><path transform="translate(-385.67 92.73)" d="M 1126.9 193.89 L 1126.9 138 L 1164.08 138 L 1164.08 142.5 L 1132.18 142.5 L 1132.18 162.68 L 1160.97 162.68 L 1160.97 167.19 L 1132.18 167.19 L 1132.18 189.39 L 1164.86 189.39 L 1164.86 193.89 L 1126.9 193.89 Z"/><path transform="translate(-405.56 92.73)" d="M 1215.8 193.89 L 1215.8 138 L 1252.98 138 L 1252.98 142.5 L 1221.08 142.5 L 1221.08 162.68 L 1249.87 162.68 L 1249.87 167.19 L 1221.08 167.19 L 1221.08 189.39 L 1253.75 189.39 L 1253.75 193.89 L 1215.8 193.89 Z"/><path transform="translate(-418.39 93.16)" d="M 1278.22 176.77 C 1278.43 179.26 1278.98 181.37 1279.89 183.1 C 1280.79 184.84 1281.96 186.24 1283.38 187.33 C 1284.8 188.42 1286.45 189.21 1288.31 189.7 C 1290.17 190.19 1292.16 190.44 1294.29 190.44 C 1296.77 190.44 1298.92 190.13 1300.73 189.5 C 1302.54 188.88 1304.02 188.04 1305.15 186.98 C 1306.29 185.92 1307.13 184.69 1307.68 183.29 C 1308.22 181.9 1308.49 180.42 1308.49 178.87 C 1308.49 176.7 1308 174.94 1307.02 173.59 C 1306.03 172.25 1304.75 171.15 1303.18 170.29 C 1301.6 169.44 1299.79 168.75 1297.74 168.24 C 1295.7 167.72 1293.6 167.21 1291.45 166.72 C 1289.31 166.23 1287.21 165.65 1285.17 164.98 C 1283.12 164.3 1281.31 163.4 1279.73 162.26 C 1278.15 161.12 1276.87 159.66 1275.89 157.87 C 1274.91 156.09 1274.42 153.83 1274.42 151.08 C 1274.42 149.17 1274.82 147.3 1275.62 145.49 C 1276.42 143.68 1277.61 142.08 1279.19 140.68 C 1280.77 139.28 1282.75 138.17 1285.13 137.34 C 1287.51 136.52 1290.25 136.1 1293.36 136.1 C 1296.51 136.1 1299.27 136.54 1301.62 137.42 C 1303.98 138.3 1305.93 139.5 1307.48 141.03 C 1309.04 142.56 1310.2 144.33 1310.98 146.35 C 1311.75 148.36 1312.14 150.51 1312.14 152.79 L 1307.09 152.79 C 1307.09 150.67 1306.72 148.83 1305.97 147.28 C 1305.22 145.73 1304.2 144.46 1302.9 143.47 C 1301.61 142.49 1300.14 141.77 1298.48 141.3 C 1296.82 140.83 1295.12 140.6 1293.36 140.6 C 1290.66 140.6 1288.4 140.98 1286.56 141.73 C 1284.73 142.48 1283.27 143.45 1282.18 144.64 C 1281.09 145.83 1280.34 147.15 1279.93 148.6 C 1279.51 150.05 1279.44 151.5 1279.69 152.94 C 1280.01 154.76 1280.73 156.2 1281.87 157.29 C 1283.01 158.38 1284.4 159.27 1286.06 159.97 C 1287.72 160.67 1289.54 161.24 1291.53 161.68 C 1293.52 162.12 1295.55 162.58 1297.63 163.07 C 1299.69 163.57 1301.7 164.15 1303.64 164.82 C 1305.58 165.49 1307.3 166.4 1308.8 167.54 C 1310.3 168.68 1311.51 170.14 1312.41 171.92 C 1313.32 173.71 1313.77 175.95 1313.77 178.64 C 1313.77 183.81 1311.99 187.82 1308.42 190.67 C 1304.84 193.51 1299.82 194.94 1293.36 194.94 C 1290.46 194.94 1287.77 194.56 1285.28 193.81 C 1282.8 193.06 1280.65 191.92 1278.84 190.4 C 1277.03 188.87 1275.62 186.98 1274.61 184.73 C 1273.6 182.48 1273.1 179.83 1273.1 176.77 L 1278.22 176.77 Z"/><path transform="translate(-439.06 92.73)" d="M 1365.5 193.89 L 1365.5 138 L 1373.57 138 L 1391.89 187.29 L 1392.04 187.29 L 1410.05 138 L 1418.05 138 L 1418.05 193.89 L 1412.77 193.89 L 1412.77 144.05 L 1412.61 144.05 L 1394.29 193.89 L 1389.33 193.89 L 1370.93 144.05 L 1370.78 144.05 L 1370.78 193.89 L 1365.5 193.89 Z"/><path transform="translate(-458.31 92.73)" d="M 1451.5 193.89 L 1451.5 138 L 1456.77 138 L 1456.77 193.89 L 1451.5 193.89 Z"/></g><g fill="#e23b2c"><path transform="translate(-345.82 70.36)" d="M 948.8 293.89 L 948.8 238 L 969.21 238 C 972.84 238 975.82 238.41 978.18 239.24 C 980.53 240.07 982.4 241.21 983.77 242.66 C 985.14 244.11 986.1 245.78 986.64 247.66 C 987.18 249.55 987.46 251.53 987.46 253.6 C 987.46 256.71 986.82 259.27 985.55 261.29 C 984.29 263.3 982.64 264.9 980.63 266.06 C 978.61 267.22 976.32 268.04 973.76 268.51 C 971.19 268.97 968.62 269.2 966.03 269.2 L 954.08 269.2 L 954.08 293.89 L 948.8 293.89 Z M 966.19 264.7 C 968.67 264.7 970.9 264.55 972.86 264.24 C 974.83 263.93 976.5 263.34 977.87 262.49 C 979.24 261.64 980.3 260.47 981.05 259 C 981.8 257.52 982.18 255.59 982.18 253.21 C 982.18 249.7 981.02 247.03 978.72 245.22 C 976.42 243.41 972.76 242.5 967.74 242.5 L 954.08 242.5 L 954.08 264.7 L 966.19 264.7 Z"/><path transform="translate(-358.93 70.78)" d="M 1007.4 265.6 C 1007.4 261.51 1007.95 257.68 1009.07 254.11 C 1010.18 250.54 1011.82 247.42 1014 244.75 C 1016.17 242.09 1018.86 239.98 1022.07 238.43 C 1025.28 236.88 1028.98 236.1 1033.17 236.1 C 1037.52 236.1 1041.33 236.86 1044.62 238.39 C 1047.9 239.92 1050.65 242.01 1052.85 244.68 C 1055.04 247.34 1056.7 250.47 1057.82 254.07 C 1058.93 257.67 1059.48 261.51 1059.48 265.6 C 1059.48 269.63 1058.93 273.42 1057.82 276.97 C 1056.7 280.51 1055.06 283.62 1052.89 286.28 C 1050.71 288.95 1048 291.06 1044.74 292.61 C 1041.47 294.16 1037.7 294.94 1033.4 294.94 C 1029.11 294.94 1025.33 294.16 1022.07 292.61 C 1018.81 291.06 1016.09 288.95 1013.92 286.28 C 1011.75 283.62 1010.11 280.51 1009.03 276.97 C 1007.94 273.42 1007.4 269.63 1007.4 265.6 Z M 1033.48 290.44 C 1037.1 290.44 1040.22 289.75 1042.83 288.38 C 1045.45 287.01 1047.59 285.18 1049.28 282.91 C 1050.96 280.63 1052.2 277.99 1053 274.99 C 1053.8 271.99 1054.21 268.86 1054.21 265.6 C 1054.21 261.72 1053.73 258.24 1052.77 255.16 C 1051.81 252.08 1050.43 249.45 1048.62 247.28 C 1046.8 245.1 1044.61 243.45 1042.02 242.31 C 1039.43 241.17 1036.53 240.6 1033.32 240.6 C 1029.75 240.6 1026.66 241.3 1024.05 242.7 C 1021.44 244.1 1019.29 245.95 1017.61 248.25 C 1015.92 250.55 1014.68 253.2 1013.88 256.2 C 1013.08 259.21 1012.68 262.34 1012.68 265.6 C 1012.68 268.91 1013.08 272.07 1013.88 275.07 C 1014.68 278.07 1015.92 280.71 1017.61 282.98 C 1019.29 285.26 1021.44 287.07 1024.05 288.42 C 1026.66 289.76 1029.81 290.44 1033.48 290.44 Z"/><path transform="translate(-376.94 70.36)" d="M 1093.18 268.51 L 1093.18 293.89 L 1087.9 293.81 L 1087.9 238 L 1109.79 238 C 1115.95 238 1120.66 239.15 1123.92 241.45 C 1127.18 243.76 1128.81 247.5 1128.81 252.67 C 1128.81 256.19 1128.09 258.98 1126.67 261.05 C 1125.25 263.12 1122.93 264.88 1119.72 266.33 C 1121.38 266.9 1122.67 267.73 1123.61 268.82 C 1124.54 269.9 1125.24 271.14 1125.7 272.54 C 1126.17 273.94 1126.46 275.41 1126.59 276.97 C 1126.72 278.52 1126.81 280.02 1126.87 281.47 C 1126.92 283.59 1127.01 285.35 1127.14 286.75 C 1127.27 288.14 1127.42 289.28 1127.6 290.16 C 1127.78 291.04 1128 291.73 1128.26 292.22 C 1128.52 292.71 1128.83 293.09 1129.19 293.34 L 1129.19 293.81 L 1123.37 293.89 C 1122.8 292.96 1122.4 291.66 1122.17 290.01 C 1121.94 288.35 1121.76 286.62 1121.63 284.81 C 1121.5 283 1121.39 281.24 1121.32 279.53 C 1121.24 277.82 1121.09 276.42 1120.89 275.34 C 1120.58 273.84 1120.07 272.63 1119.37 271.73 C 1118.68 270.82 1117.83 270.14 1116.85 269.67 C 1115.87 269.2 1114.77 268.89 1113.55 268.74 C 1112.34 268.58 1111.08 268.51 1109.79 268.51 L 1093.18 268.51 Z M 1109.63 264 C 1111.6 264 1113.42 263.8 1115.11 263.38 C 1116.79 262.97 1118.25 262.31 1119.49 261.4 C 1120.73 260.5 1121.72 259.35 1122.44 257.95 C 1123.17 256.55 1123.53 254.87 1123.53 252.9 C 1123.53 250.83 1123.15 249.13 1122.4 247.78 C 1121.65 246.44 1120.64 245.37 1119.37 244.6 C 1118.11 243.82 1116.66 243.28 1115.03 242.97 C 1113.4 242.66 1111.7 242.5 1109.94 242.5 L 1093.18 242.5 L 1093.18 264 L 1109.63 264 Z"/><path transform="translate(-390.44 70.36)" d="M 1148.2 238 L 1188.87 238 L 1188.87 242.5 L 1171.18 242.5 L 1171.18 293.89 L 1165.9 293.89 L 1165.9 242.5 L 1148.2 242.5 L 1148.2 238 Z"/><path transform="translate(-402.86 70.36)" d="M 1203.7 293.89 L 1225.67 238 L 1231.64 238 L 1253.07 293.89 L 1247.63 293.89 L 1241.19 276.35 L 1215.73 276.35 L 1209.13 293.89 L 1203.7 293.89 Z M 1217.51 271.84 L 1239.4 271.84 L 1228.46 242.5 L 1217.51 271.84 Z"/><path transform="translate(-419.10 70.36)" d="M 1276.3 293.89 L 1276.3 238 L 1312.31 238 L 1312.31 242.5 L 1281.58 242.5 L 1281.58 262.68 L 1309.52 262.68 L 1309.52 267.19 L 1281.58 267.19 L 1281.58 293.89 L 1276.3 293.89 Z"/><path transform="translate(-592.27 70.78)" d="M 1491 265.6 C 1491 261.51 1491.55 257.68 1492.67 254.11 C 1493.78 250.54 1495.42 247.42 1497.6 244.75 C 1499.77 242.09 1502.46 239.98 1505.67 238.43 C 1508.88 236.88 1512.58 236.1 1516.77 236.1 C 1521.12 236.1 1524.93 236.86 1528.22 238.39 C 1531.5 239.92 1534.25 242.01 1536.45 244.68 C 1538.64 247.34 1540.3 250.47 1541.41 254.07 C 1542.53 257.67 1543.08 261.51 1543.08 265.6 C 1543.08 269.63 1542.53 273.42 1541.41 276.97 C 1540.3 280.51 1538.66 283.62 1536.48 286.28 C 1534.31 288.95 1531.59 291.06 1528.33 292.61 C 1525.07 294.16 1521.3 294.94 1517 294.94 C 1512.71 294.94 1508.93 294.16 1505.67 292.61 C 1502.41 291.06 1499.69 288.95 1497.52 286.28 C 1495.34 283.62 1493.71 280.51 1492.63 276.97 C 1491.54 273.42 1491 269.63 1491 265.6 Z M 1517.08 290.44 C 1520.7 290.44 1523.82 289.75 1526.43 288.38 C 1529.05 287.01 1531.19 285.18 1532.87 282.91 C 1534.56 280.63 1535.8 277.99 1536.6 274.99 C 1537.4 271.99 1537.8 268.86 1537.8 265.6 C 1537.8 261.72 1537.33 258.24 1536.37 255.16 C 1535.41 252.08 1534.03 249.45 1532.22 247.28 C 1530.4 245.1 1528.2 243.45 1525.62 242.31 C 1523.03 241.17 1520.13 240.6 1516.92 240.6 C 1513.35 240.6 1510.26 241.3 1507.65 242.7 C 1505.03 244.1 1502.89 245.95 1501.21 248.25 C 1499.52 250.55 1498.28 253.2 1497.48 256.2 C 1496.68 259.21 1496.28 262.34 1496.28 265.6 C 1496.28 268.91 1496.68 272.07 1497.48 275.07 C 1498.28 278.07 1499.52 280.71 1501.21 282.98 C 1502.89 285.26 1505.03 287.07 1507.65 288.42 C 1510.26 289.76 1513.4 290.44 1517.08 290.44 Z"/><path transform="translate(-449.11 70.36)" d="M 1410.4 293.89 L 1410.4 238 L 1415.68 238 L 1415.68 289.39 L 1445.64 289.39 L 1445.64 293.89 L 1410.4 293.89 Z"/><path transform="translate(-462.09 70.36)" d="M 1468.4 293.89 L 1468.4 238 L 1473.68 238 L 1473.68 293.89 L 1468.4 293.89 Z"/><path transform="translate(-467.15 70.78)" d="M 1491 265.6 C 1491 261.51 1491.55 257.68 1492.67 254.11 C 1493.78 250.54 1495.42 247.42 1497.6 244.75 C 1499.77 242.09 1502.46 239.98 1505.67 238.43 C 1508.88 236.88 1512.58 236.1 1516.77 236.1 C 1521.12 236.1 1524.93 236.86 1528.22 238.39 C 1531.5 239.92 1534.25 242.01 1536.45 244.68 C 1538.64 247.34 1540.3 250.47 1541.41 254.07 C 1542.53 257.67 1543.08 261.51 1543.08 265.6 C 1543.08 269.63 1542.53 273.42 1541.41 276.97 C 1540.3 280.51 1538.66 283.62 1536.48 286.28 C 1534.31 288.95 1531.59 291.06 1528.33 292.61 C 1525.07 294.16 1521.3 294.94 1517 294.94 C 1512.71 294.94 1508.93 294.16 1505.67 292.61 C 1502.41 291.06 1499.69 288.95 1497.52 286.28 C 1495.34 283.62 1493.71 280.51 1492.63 276.97 C 1491.54 273.42 1491 269.63 1491 265.6 Z M 1517.08 290.44 C 1520.7 290.44 1523.82 289.75 1526.43 288.38 C 1529.05 287.01 1531.19 285.18 1532.87 282.91 C 1534.56 280.63 1535.8 277.99 1536.6 274.99 C 1537.4 271.99 1537.8 268.86 1537.8 265.6 C 1537.8 261.72 1537.33 258.24 1536.37 255.16 C 1535.41 252.08 1534.03 249.45 1532.22 247.28 C 1530.4 245.1 1528.2 243.45 1525.62 242.31 C 1523.03 241.17 1520.13 240.6 1516.92 240.6 C 1513.35 240.6 1510.26 241.3 1507.65 242.7 C 1505.03 244.1 1502.89 245.95 1501.21 248.25 C 1499.52 250.55 1498.28 253.2 1497.48 256.2 C 1496.68 259.21 1496.28 262.34 1496.28 265.6 C 1496.28 268.91 1496.68 272.07 1497.48 275.07 C 1498.28 278.07 1499.52 280.71 1501.21 282.98 C 1502.89 285.26 1505.03 287.07 1507.65 288.42 C 1510.26 289.76 1513.4 290.44 1517.08 290.44 Z"/></g><path fill="#fff" d="M601 209h401v10.5H601zM601 377h464v10.5H601z"/></svg>
+      <span class="lema-movil" aria-hidden="true">BIENVENIDO<small>ESTE ES MI <b>PORTAFOLIO</b></small></span>
+    </h1>
+    <a class="bajar" href="#yo-soy" aria-label="Bajar a Yo soy"><svg class="flecha" width="42" height="24" viewBox="0 0 42 24"><path d="M2 2l19 19L40 2"/></svg></a>
+  </div>
 
-                            </ul>
-                    </div>
-            </div>
-        </nav>
+  <section id="yo-soy">
+    <h2>Yo <span class="r">soy</span></h2>
+    <div class="bio">
+      <p>Diseñador gráfico digital apasionado por el diseño en todas sus formas y expresiones. Soy egresado de Inacap, en donde cursé la carrera de diseño gráfico profesional para después seguir alimentándome de conocimientos en diseño web y ambientes digitales.</p>
+      <p>En mi carrera laboral he diseñado para entidades como Led Studio, Smartdevice, Yapp Chile y Sodimac, entre otras, siempre dando lo mejor y haciendo que las cosas sucedan.</p>
+    </div>
+    <div class="cv" id="cv"></div>
+  </section>
 
+  <section id="mi-trabajo">
+    <h2><span class="r">Mi</span> trabajo</h2>
+    <div class="filtros" role="group" aria-label="Filtrar trabajos">
+      <button type="button" aria-pressed="true">Diseño web</button>
+      <button type="button" aria-pressed="false">Emkt</button>
+      <button type="button" aria-pressed="false">Ecommerce</button>
+      <button type="button" aria-pressed="false">Otros</button>
+    </div>
+    <div class="muro" id="muro"></div>
+  </section>
 
-        <header class="header text-center text-white">
-                <div>
-                    <h1>Soy Josefa Adriazola</h1>
-                    <h2>Diseñadora</h2>
-                </div>
-        </header>
+  <section id="referencias">
+    <h2>Referencias</h2>
+    <div class="carrusel" role="group" aria-roledescription="carrusel" aria-label="Recomendaciones">
+      <button type="button" id="cita-ant" aria-label="Recomendación anterior"><svg class="flecha" width="24" height="42" viewBox="0 0 24 42"><path d="M21 2L2 21l19 19"/></svg></button>
+      <div class="citas" id="citas" tabindex="0" aria-label="Recomendaciones, usa las flechas del teclado"></div>
+      <button type="button" id="cita-sig" aria-label="Recomendación siguiente"><svg class="flecha" width="24" height="42" viewBox="0 0 24 42"><path d="M3 2l19 19L3 40"/></svg></button>
+    </div>
+  </section>
 
-        <section class="py-5 d-none d-sm-none d-md-block" id="sobremi">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-12 text-center py-5">
-                            <p class="bold">Hola Julio Adriazola, diseñador gráfico profesional de 28 años de edad y amante de el anime y la tecnología. A continuación les presento mi experiencia  y portafolio profesional.</p>
-                        </div>
-                        <div class="col-md-6"><p>Para comenzar debo mencionar que a pesar de el tiempo de congelación de carrera pude terminar con honores. Posteriormente me dedique al trabajo en áreas digitales, 
-                            para luego seguir estudiando; en esta ocación Diseño y desarrollo web en Duoc en su modalidad de diplomado.</p></div>
-                        <div class="col-md-6"><p>En mis años de experiencia puedo decir que soy un profesional que le gusta investigar y entregar soluciones que tomen los detalles en cuenta. </p>
-                            <p>Actualmente pertenezco a la empresa Sodimac en donde me desempeño en el área de Marketing. </p>
-                        </div>
-            
-                    </div>
-                </div>
-        </section>
+  <section id="hablemos" class="contacto">
+    <h2>Hablemos</h2>
+    <div class="datos">
+      <a href="https://wa.me/56975154887" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al +569 751 54 887"><svg viewBox="329 2204 36 36" width="36" height="36" aria-hidden="true"><path transform="translate(325.63 2204.20)" d="M 20.93 0 C 20.92 0.01 20.9 0.01 20.87 0.01 C 11.22 0.01 3.37 7.86 3.37 17.51 C 3.37 21.45 4.71 25.28 7.17 28.36 L 4.63 34.28 C 4.42 34.76 4.64 35.33 5.12 35.53 C 5.29 35.6 5.48 35.62 5.67 35.59 L 15 33.95 C 16.87 34.63 18.84 34.97 20.82 34.96 C 30.48 34.96 38.33 27.11 38.33 17.46 C 38.35 7.83 30.55 0.01 20.93 0 Z M 20.83 33.06 C 18.99 33.06 17.17 32.73 15.44 32.08 C 15.28 32.02 15.11 32.01 14.94 32.03 L 7.08 33.41 L 9.16 28.57 C 9.3 28.24 9.24 27.85 9 27.57 C 7.88 26.26 6.98 24.77 6.35 23.16 C 5.65 21.36 5.28 19.44 5.28 17.51 C 5.28 8.9 12.29 1.91 20.88 1.91 C 29.46 1.89 36.42 8.82 36.43 17.4 C 36.43 17.42 36.43 17.44 36.43 17.46 C 36.43 26.07 29.43 33.06 20.83 33.06 Z"/><path transform="translate(224.95 2071.50)" d="M 120.77 146.7 L 115.62 146.7 C 115.1 146.7 114.67 147.13 114.67 147.65 C 114.67 148.18 115.1 148.61 115.62 148.61 L 120.77 148.61 C 121.3 148.61 121.73 148.18 121.73 147.65 C 121.73 147.13 121.3 146.7 120.77 146.7 Z"/><path transform="translate(224.95 2026.27)" d="M 127.45 196.7 L 115.62 196.7 C 115.1 196.7 114.67 197.13 114.67 197.65 C 114.67 198.18 115.1 198.61 115.62 198.61 L 127.45 198.61 C 127.97 198.61 128.4 198.18 128.4 197.65 C 128.4 197.13 127.97 196.7 127.45 196.7 Z"/></svg><span>+569 751 54 887</span></a>
+      <a href="mailto:bernabeadriazola@gmail.com"><svg viewBox="702 2204 36 36" width="36" height="36" aria-hidden="true"><path transform="translate(631.44 2064.97)" d="M 100.09 161.15 L 94.43 154.5 L 99.46 151.63 C 99.95 151.35 100.12 150.72 99.84 150.23 C 99.56 149.74 98.93 149.57 98.44 149.85 C 98.02 150.09 88.5 155.52 88.03 155.79 C 87.56 155.52 78.03 150.09 77.62 149.85 C 77.13 149.57 76.5 149.74 76.22 150.23 C 75.94 150.72 76.11 151.35 76.6 151.63 L 81.63 154.5 L 75.97 161.15 C 75.6 161.58 75.66 162.23 76.09 162.59 C 76.52 162.96 77.16 162.91 77.53 162.48 L 83.44 155.53 L 87.52 157.86 C 87.84 158.04 88.22 158.04 88.54 157.86 L 92.62 155.53 L 98.53 162.48 C 98.9 162.91 99.54 162.96 99.97 162.59 C 100.4 162.23 100.46 161.58 100.09 161.15 Z"/><path transform="translate(702.00 2129.00)" d="M 31.87 81 L 3.07 81 C 1.38 81 0 82.38 0 84.07 L 0 101.82 C 0 103.51 1.38 104.89 3.07 104.89 L 31.87 104.89 C 33.57 104.89 34.95 103.51 34.95 101.82 L 34.95 84.07 C 34.95 82.38 33.57 81 31.87 81 Z M 32.9 101.82 C 32.9 102.38 32.44 102.84 31.87 102.84 L 3.07 102.84 C 2.51 102.84 2.05 102.38 2.05 101.82 L 2.05 84.07 C 2.05 83.51 2.51 83.05 3.07 83.05 L 31.87 83.05 C 32.44 83.05 32.9 83.51 32.9 84.07 L 32.9 101.82 Z"/></svg><span>bernabeadriazola@gmail.com</span></a>
+    </div>
+  </section>
+</main>
+<footer><b>Julio Adriazola</b></footer>
 
-
-        <section class="py-5" id="experiencia">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-center">
-                        <h2>ÚLTIMAS EXPERIENCIA</h2>
-                    </div>
-                    <div class="col-md-6 text-center py-5">
-
-                        <img src="assets/img/logoyapp.png" class="exp" data-toggle="tooltip" data-placement="top" title="Empresa dedicada a la tecnología">
-                        <h3>Yapp Chile</h3>
-                        <small>2017 - 2019</small>
-                    </div>
-                    <div class="col-md-6 text-center py-5">
-                            <img src="assets/img/sodimac.jpg" class="exp" data-toggle="tooltip" data-placement="top" title="Empresa retail dedicada a la venta de articulos para el mejoramiento del hogar">
-                            <h3>Sodimac</h3>
-                            <small>2019</small>
-                    </div>
-                    <div class="col-md-12 text-center">
-
-                            <!-- Button trigger modal -->
-                            <button type="button" class="btn btn-dark btn-lg" data-toggle="modal" data-target="#exampleModal">
-                                    Ver más
-                                </button>
-                                
-                                <!-- Modal -->
-                                <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                                    <div class="modal-dialog" role="document">
-                                    <div class="modal-content">
-                                        <div class="modal-header">
-                                        <h5 class="modal-title" id="exampleModalLabel">Experiencia</h5>
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">&times;</span>
-                                        </button>
-                                        </div>
-                                        <div class="modal-body text-left">
-                                                <ul class="list-group list-group-flush">
-                                                        <li class="list-group-item">Ledstudio</li>
-                                                        <li class="list-group-item">Smartdevice</li>
-                                                        <li class="list-group-item">Entienda</li>
-                                                        <li class="list-group-item">Yapp Chile</li>
-                                                        <li class="list-group-item">Sodimac</li>
-                                                    </ul>
-                                        </div>
-                                        <div class="modal-footer">
-                                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                                        </div>
-                                    </div>
-                                    </div>
-                                </div>
-
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="morado py-5" id="ultimostrabajos">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-center text-white mb-5">
-                        <h2>MIS ÚLTIMOS TRABAJOS</h2>
-                    </div>
-                    <div class="col-md-4 py-3">
-                            <div class="card">
-                                    <img src="assets/img/cuppon.png" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                    <h5 class="card-title">Cuppon</h5>
-                                    <p class="card-text">Proyecto de prueba para plataforma de cupones</p>
-                                    </div>
-                                </div>
-                    </div>
-                    <div class="col-md-4 py-3">
-                            <div class="card" >
-                                    <img src="assets/img/dmark.png" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                    <h5 class="card-title">DMARK</h5>
-                                    <p class="card-text">Proyecto de prueba para agencia de publicidad.</p>
-                                    </div>
-                                </div>
-                    </div>
-                    <div class="col-md-4 py-3">
-                            <div class="card">
-                                    <img src="assets/img/iguana_page.png" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                    <h5 class="card-title">Iguana Page</h5>
-                                    <p class="card-text">Proyecto sitio informativo de Iguanas.</p>
-                                    </div>
-                                </div>
-                    </div>
-                    <div class="col-md-4 py-3">
-                            <div class="card">
-                                    <img src="assets/img/meet_coffee.png" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                    <h5 class="card-title">Meet Coffee</h5>
-                                    <p class="card-text">Proyecto de prueba para Cowork.</p>
-                                    </div>
-                                </div>
-                    </div>
-                    <div class="col-md-4 py-3">
-                            <div class="card">
-                                    <img src="assets/img/ricomida.png" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                    <h5 class="card-title">Ricomida</h5>
-                                    <p class="card-text">Proyecto de prueba para Restorant.</p>
-                                    </div>
-                                </div>
-                    </div>
-                    <div class="col-md-4 py-3">                        <div class="card">
-                            <img src="assets/img/suricata.png" class="card-img-top" alt="...">
-                            <div class="card-body">
-                            <h5 class="card-title">Suricata</h5>
-                            <p class="card-text">Proyecto sitio informativo de Suricatas.</p>
-                            </div>
-                        </div></div>
-
-                </div>
-            </div>
-        </section>
-
-        <section id="contacto" class="py-5">
-            <div class="container">
-                <div class="row">
-
-                    <div class="col-md-12 text-center">
-                        <h2>CONTACTO</h2>
-                    </div>
-                    <div class="col-md-12 text-center">
-                            <div class="typeform-widget" data-url="https://julio051816.typeform.com/to/KnzyEG" style="width: 100%; height: 500px;"></div> <script> (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm", b="https://embed.typeform.com/"; if(!gi.call(d,id)) { js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() </script> <div style="font-family: Sans-Serif;font-size: 12px;color: #999;opacity: 0.5; padding-top: 5px;"> powered by <a href="https://admin.typeform.com/signup?utm_campaign=KnzyEG&utm_source=typeform.com-13940609-Basic&utm_medium=typeform&utm_content=typeform-embedded-poweredbytypeform&utm_term=ES" style="color: #999" target="_blank">Typeform</a> </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <footer class="morado py-5">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 text-center text-white"><h2>Julio Adriazola</h2></div>
-                    <div class="col-md-6 text-center text-white">
-                            <a href="https://github.com/" class="text-white"><i class="fab fa-github-square fa-3x mr-3"></i></a>
-                            <a href="https://www.linkedin.com/" class="text-white"><i class="fab fa-linkedin fa-3x mr-3"></i></a>
-                            <a href="https://twitter.com/?lang=es" class="text-white"><i class="fab fa-twitter-square fa-3x mr-3"></i></a>
-                            <a href="https://www.facebook.com/" class="text-white"><i class="fab fa-facebook-square fa-3x mr-3"></i></a>
-                    </div>
-                </div>
-            </div>
-        </footer>
-
-
-    <!--jQuery 3.3.1 min-->
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
-
-    <!--Popper JS 1.14.3 min-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
-
-    <!--Bootstrap JS 4.2.1 min-->
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
-
-    <!--Mi script-->
-    <script src="assets/js/script.js"></script>
-
-
+<dialog id="ventana" aria-label="Trabajo ampliado">
+  <div class="vista">
+    <figure><img id="v-img" alt=""><figcaption aria-live="polite"><b id="v-tit"></b><span id="v-des"></span><br><span class="falta" id="v-ej">Ejemplo, por reemplazar</span></figcaption></figure>
+    <button type="button" class="redondo cerrar" id="v-cerrar" aria-label="Cerrar"><svg class="flecha" width="34" height="34" viewBox="0 0 34 34"><path d="M4 4l26 26M30 4L4 30"/></svg></button>
+    <button type="button" class="redondo ant" id="v-ant" aria-label="Trabajo anterior"><svg class="flecha" width="24" height="42" viewBox="0 0 24 42"><path d="M20 4L3 21l17 17"/></svg></button>
+    <button type="button" class="redondo sig" id="v-sig" aria-label="Trabajo siguiente"><svg class="flecha" width="24" height="42" viewBox="0 0 24 42"><path d="M4 4l17 17L4 38"/></svg></button>
+  </div>
+</dialog>
+<script src="contenido.js"></script>
+<script src="sitio.js"></script>
 </body>
 </html>
